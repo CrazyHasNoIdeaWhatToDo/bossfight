@@ -1,0 +1,2 @@
+New sounds this round are cut and level-matched from the 'RPG Sound Pack' by artisticdude (CC0, opengameart.org/content/rpg-sound-pack): frost_nova, chain_lightning, meteor_impact, shield_bash, berserk_roar, swing, duck_* and keen_*.
+ready_chime, auto_special and revive are synthesised tones.
